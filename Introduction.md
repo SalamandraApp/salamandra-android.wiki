@@ -1,0 +1,1 @@
+Salamandra is an open source project, originally created in 2024 by two college students, who shared an enthusiasm in Computer Science, as well as in Fitness. 
