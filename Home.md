@@ -1,1 +1,2 @@
-Welcome to the salamandra-android wiki!
+![](android_banner.png)
+
