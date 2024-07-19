@@ -1,2 +1,1 @@
-![](android_banner.png)
-
+![kotlin_banner](https://github.com/SalamandraApp/salamandra-android/blob/main/android_banner.png)
