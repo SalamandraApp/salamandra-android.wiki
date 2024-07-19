@@ -13,4 +13,5 @@
 - Getting started
 - Some experience
 - Amateur
-- Advanced
+- Athlete
+- Elite
