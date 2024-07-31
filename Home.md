@@ -2,9 +2,9 @@
 # Welcome to Salamandra Android's app wiki!
 Below is a short description of the contents of this wiki, along with the current status of the documentation progress:
 
-| Section           | State        | Description                                                                                           |
-| ----------------- | ------------ | ----------------------------------------------------------------------------------------------------- |
-| Introduction      | ✅ Up to date | Overview of the project, its purpose, and key features.                                               |
+| Section           | State        | Description                                                                                            |
+| ----------------- | ------------ | -----------------------------------------------------------------------------------------------------  |
+| Introduction      | ✅ Up to date | Overview of the project, its purpose, and things to bear in mind.                                     |
 | Getting Started   | ⏳ Not done   | Instructions on how to clone the repository, set up the development environment, and run the project. |
 | Usage             | ⏳ Not done   | User guide, including screenshots and explanations of major features.                                 |
 | Tech Stack        | ⏳ Not done   | A list of al the technologies used in the project.                                                    |
