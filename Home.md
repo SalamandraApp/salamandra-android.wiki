@@ -1,6 +1,6 @@
 ![kotlin_banner](https://github.com/SalamandraApp/salamandra-android/blob/main/android_banner.png)
 # Welcome to Salamandra Android's app wiki!
-Below is short description of the contents of this wiki, along with the current status of the documentation progress:
+Below is a short description of the contents of this wiki, along with the current status of the documentation progress:
 
 | Section           | State        | Description                                                                                           |
 | ----------------- | ------------ | ----------------------------------------------------------------------------------------------------- |
