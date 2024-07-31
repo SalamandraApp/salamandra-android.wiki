@@ -1,3 +1,3 @@
 This is the repository containing Salamandra's android app, a fully open source fitness and nutrition planner, currently in early stages of development. The app leverages cutting-edge features and adheres to best practices in Android development, positioning it as a reliable and rapidly evolving application.
 
-At present, Salamandra is not available to the general public due to its incomplete functionality. However, we encourage you to follow this wiki for updates in order to be among the first to know when Salamandra becomes widely accessible at an app strore.
+At present, Salamandra is not available to the general public due to its incomplete functionality. However, we encourage you to keep up with this wiki for updates in order to be among the first to know when Salamandra becomes widely accessible at an app strore.
