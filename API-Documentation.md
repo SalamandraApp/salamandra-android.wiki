@@ -1,0 +1,1 @@
+All documentation relative to the API used can be found in the [server repository's wiki](https://github.com/SalamandraApp/salamandra-server/wiki)
